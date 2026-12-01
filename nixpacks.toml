@@ -1,0 +1,10 @@
+[variables]
+NODE_ENV = "production"
+NODE_VERSION = "20.20.2"
+PYTHON = "python3"
+
+[phases.setup]
+nixPkgs = ["python3", "gcc", "gnumake"]
+
+[phases.install]
+cmds = ["npm install --no-audit --no-fund"]
